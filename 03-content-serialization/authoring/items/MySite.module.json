@@ -1,0 +1,18 @@
+{
+  "namespace": "MySite",
+  "references": [],
+  "items": {
+    "includes": [
+      {
+        "name": "templates",
+        "path": "/sitecore/templates/Project/MySite",
+        "scope": "ItemAndDescendants"
+      },
+      {
+        "name": "placeholderSettings",
+        "path": "/sitecore/layout/Placeholder Settings/Project/MySite",
+        "scope": "ItemAndDescendants"
+      }
+    ]
+  }
+}

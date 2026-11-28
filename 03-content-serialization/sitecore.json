@@ -1,0 +1,5 @@
+{
+  "modules": [
+    "authoring/items/*.module.json"
+  ]
+}

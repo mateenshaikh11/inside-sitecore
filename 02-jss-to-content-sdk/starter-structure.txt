@@ -1,0 +1,26 @@
+nextjs-app-router/
+├─ .env.remote.example        # variables for a SitecoreAI (Edge) connection
+├─ .env.container.example     # variables for a local Docker instance
+├─ sitecore.config.ts         # runtime config (minimal, env-driven)
+├─ sitecore.config.ts.example # every option, written out
+├─ sitecore.cli.config.ts     # sitecore-tools build and component map config
+├─ next.config.ts             # remotePatterns, rewrites, next-intl plugin
+├─ AGENTS.md, CLAUDE.md, Skills.md, .cursor/, .agents/  # AI coding guidance
+└─ src/
+   ├─ proxy.ts                # replaces JSS middleware
+   ├─ Providers.tsx           # 'use client' SitecoreProvider
+   ├─ Bootstrap.tsx           # 'use client' analytics and events init
+   ├─ Layout.tsx              # AppPlaceholder and DesignLibraryApp
+   ├─ lib/sitecore-client.ts  # SitecoreClient instance
+   ├─ i18n/routing.ts         # next-intl routing
+   ├─ i18n/request.ts         # dictionary loading
+   └─ app/
+      ├─ layout.tsx
+      ├─ [site]/layout.tsx
+      ├─ [site]/[locale]/[[...path]]/page.tsx
+      └─ api/
+         ├─ editing/config/route.ts
+         ├─ editing/render/route.ts
+         ├─ sitemap/route.ts
+         ├─ robots/route.ts
+         └─ llms-txt/route.ts

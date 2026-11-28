@@ -1,0 +1,12 @@
+{
+  "invocation_id": "<guid>",
+  "updates": [
+    {
+      "identifier": "<entity-id>",
+      "entity_definition": "Item",
+      "operation": "Update",
+      "entity_culture": "en"
+    }
+  ],
+  "continues": false
+}

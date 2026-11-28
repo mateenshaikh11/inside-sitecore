@@ -1,0 +1,12 @@
+POST https://edge.sitecorecloud.io/api/admin/v1/webhooks
+Authorization: Bearer <EDGE_ADMIN_TOKEN>
+Content-Type: application/json
+
+{
+  "label": "OSR revalidate",
+  "uri": "https://your-domain.com/api/revalidate",
+  "method": "POST",
+  "headers": { "x-revalidate-secret": "<SITECORE_REVALIDATE_SECRET>" },
+  "createdBy": "<your-name>",
+  "executionMode": "OnUpdate"
+}

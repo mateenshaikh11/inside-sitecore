@@ -1,0 +1,14 @@
+// Excerpts for xmcloud.build.json: how serialized items deploy on SitecoreAI
+"deployItems": {
+  "modules": [
+    "MySite"
+  ]
+}
+
+"postActions": {
+  "actions": {
+    "scsModules": {
+      "modules": ["MySite"]
+    }
+  }
+}

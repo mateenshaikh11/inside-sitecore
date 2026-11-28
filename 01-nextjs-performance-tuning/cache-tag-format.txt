@@ -1,0 +1,3 @@
+sc:route:{site}:{locale}:{path}      e.g. sc:route:default:en:about
+sc:item:{id}:{locale}                e.g. sc:item:<item-id>:en
+sc:dict:{site}:{locale}              e.g. sc:dict:default:en
